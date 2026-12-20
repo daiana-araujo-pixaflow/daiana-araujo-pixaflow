@@ -1,4 +1,4 @@
 <div>
   <h1 align="center">
-    Hi 👋, I'm <i>Daiana de Paula</i>
+    Hi 👋, I'm <i>Daiana Araujo</i>
   </h1>
